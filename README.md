@@ -136,7 +136,37 @@ PyQt5. If not, see <http://www.gnu.org/licenses/>.
 
 </details>
 
+## Danksagung / Acknowledgments
 
+KeyGenPy wäre ohne die folgenden Open-Source-Projekte und die Community
+nicht möglich:
+
+### Abhängigkeiten / Dependencies
+
+- **[PySide6](https://www.qt.io/qt-for-python)** — The Qt Company Ltd.
+  Das offizielle Python-Binding für das Qt-Framework. Bildet die Grundlage
+  der gesamten Benutzeroberfläche. Lizenziert unter LGPLv3.
+
+- **[requests](https://requests.readthedocs.io/)** — Kenneth Reitz &
+  Mitwirkende. HTTP-Bibliothek für Python, die für die Update-Prüfung
+  gegen die GitHub-API verwendet wird. Lizenziert unter Apache 2.0.
+
+### Inspiration & Vorbilder
+
+- Der Open-Source-Gemeinschaft für zahlreiche Passwortgeneratoren, deren
+  Funktionsumfang und Gestaltung als Inspiration dienten.
+- Der Qt-Community für Beispiele, Dokumentation und Hilfestellung im Forum.
+
+### Besonderer Dank
+
+- Den Mitwirkenden an Python, Qt und der Open-Source-Bewegung im
+  Allgemeinen — ohne deren Arbeit wäre dieses Projekt nicht möglich.
+
+### Lizenz-Hinweis
+
+Die vollständigen Lizenztexte aller verwendeten Bibliotheken befinden sich
+im Verzeichnis [`licenses/`](licenses/) und in der Datei
+[`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
 
 <details>
 <summary>🔒 macOS Gatekeeper-Info</summary>
