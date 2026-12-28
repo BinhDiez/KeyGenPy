@@ -219,17 +219,6 @@ Bei einer neueren Version öffnet sich die Release-Seite im Browser.
 
 ---
 
-⌨️ Tastaturkürzel
-
-Kürzel Aktion
-Ctrl+G Neues Passwort generieren
-Ctrl+Shift+C Passwort in Zwischenablage kopieren
-Esc Fenster schließen
-
-</details>
-
----
-
 <details id="download">
 <summary>🖥️ Download-Info</summary>
 
