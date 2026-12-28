@@ -225,18 +225,22 @@ Esc Fenster schließen
 
 ---
 
-📦 Download
+<details id="download">
+<summary>🖥️ Download-Info / Download information / Thông tin tải xuống</summary>
 
-<details>
-<summary><b>Verfügbare Versionen</b></summary>
+### Download-Versionen / Download versions / Các phiên bản tải xuống
 
-Suffix Betriebssystem
-_macOS_as Apple Silicon (M1–M4)
-_macOS_intel Intel Macs
+| Suffix | Betriebssystem / Operating system / Hệ điều hành |
+|--------|--------------------------------------------------|
+| `_macOS_arm64` | 🍎 Apple Silicon (M1–M4) |
+| `_macOS_x86_64` | 🍎 Intel Macs |
+| `_windows_x64` | 🪟 Windows 64 Bit |
 
-Windows wird derzeit nicht unterstützt / not supported
+> ⚠️ **Windows on ARM** wird derzeit nicht unterstützt / not supported / hiện chưa được hỗ trợ.
 
 </details>
+
+---
 
 <details>
 <summary><b>7z-Archive entpacken</b></summary>
