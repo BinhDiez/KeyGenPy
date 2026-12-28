@@ -383,6 +383,9 @@ THIRD_PARTY_LICENSES.md dokumentiert.
 
 ---
 
+<details id="🙏 Danksagung">
+<summary>🖥️ Download-Info / Download information / Thông tin tải xuống</summary>
+
 🙏 Danksagung
 
 KeyGenPy wäre ohne die folgenden Open-Source-Projekte und die Community
@@ -425,6 +428,8 @@ nicht möglich:
 Die vollständigen Lizenztexte aller verwendeten Bibliotheken befinden sich
 im Verzeichnis licenses/ und in der Datei
 THIRD_PARTY_LICENSES.md.
+
+</details>
 
 </details>
 
