@@ -226,7 +226,7 @@ Esc Fenster schließen
 ---
 
 <details id="download">
-<summary>🖥️ Download-Info / Download information / Thông tin tải xuống</summary>
+<summary>🖥️ Download-Info</summary>
 
 ### Download-Versionen / Download versions / Các phiên bản tải xuống
 
@@ -297,8 +297,10 @@ Danach die App erneut starten.
 
 ---
 
-🛡️ Lizenzen
+<details id="Lizenzen">
+<summary>🛡️ Lizenzen</summary>
 
+  
 <details>
 <summary><b>MIT-Lizenz (KeyGenPy)</b></summary>
 
@@ -379,6 +381,7 @@ Die vollständigen Lizenztexte liegen im Verzeichnis
 licenses/ und sind in
 THIRD_PARTY_LICENSES.md dokumentiert.
 
+</details>
 </details>
 
 ---
