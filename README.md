@@ -153,7 +153,10 @@ python KeyGenPy_PySide6.py
 
 ---
 
-🚀 Verwendung
+<details id="Verwendung">
+<summary>🚀 Verwendung</summary>
+  
+
 
 <details>
 <summary><b>Grundlegende Bedienung</b></summary>
@@ -223,12 +226,14 @@ Ctrl+G Neues Passwort generieren
 Ctrl+Shift+C Passwort in Zwischenablage kopieren
 Esc Fenster schließen
 
+</details>
+
 ---
 
 <details id="download">
 <summary>🖥️ Download-Info</summary>
 
-### Download-Versionen / Download versions / Các phiên bản tải xuống
+### Download-Versionen 
 
 | Suffix | Betriebssystem / Operating system / Hệ điều hành |
 |--------|--------------------------------------------------|
