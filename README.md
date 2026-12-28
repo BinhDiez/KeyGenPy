@@ -216,7 +216,7 @@ Im Info-Dialog (ⓘ-Button oben rechts) können Sie über
 Bei einer neueren Version öffnet sich die Release-Seite im Browser.
 
 </details>
-
+</details>
 ---
 
 <details id="download">
