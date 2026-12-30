@@ -404,15 +404,12 @@ nicht möglich:
 
 · Der Open-Source-Gemeinschaft für zahlreiche Passwortgeneratoren, deren
   Funktionsumfang und Gestaltung als Inspiration dienten.
-· Der Qt-Community für Beispiele, Dokumentation und Hilfestellung im Forum.
 
 </details>
 
 <details>
 <summary><b>Besonderer Dank</b></summary>
 
-· Allen Nutzerinnen und Nutzern, die durch Feedback, Bug-Reports und
-  Verbesserungsvorschläge zur Weiterentwicklung beigetragen haben.
 · Den Mitwirkenden an Python, Qt und der Open-Source-Bewegung im
   Allgemeinen — ohne deren Arbeit wäre dieses Projekt nicht möglich.
 
