@@ -130,6 +130,77 @@ Laden Sie die passende Version für Ihr System unter
 [**Releases**](https://github.com/BinhDiez/KeyGenPy/releases) herunter.
 Siehe auch [Download-Info](#-download).
 
+<details id="download">
+<summary>🖥️ Download-Info</summary>
+
+### Download-Versionen 
+
+| Suffix | Betriebssystem / Operating system / Hệ điều hành |
+|--------|--------------------------------------------------|
+| `_macOS_arm64` | 🍎 Apple Silicon (M1–M4) |
+| `_macOS_x86_64` | 🍎 Intel Macs |
+| `_windows_x64` | 🪟 Windows 64 Bit |
+
+> ⚠️ **Windows on ARM** wird derzeit nicht unterstützt / not supported / hiện chưa được hỗ trợ.
+
+</details>
+
+
+<details>
+<summary><b>7z-Archive entpacken</b></summary>
+
+Betriebssystem Empfohlene App
+🍎 macOS Keka – https://www.keka.io/
+🪟 Windows 7-Zip – https://www.7-zip.org/
+
+</details>
+
+<details>
+<summary><b>🔑 7z-Passwort</b></summary>
+
+```text
+BinhDiez
+```
+
+</details>
+
+<details>
+<summary><b>🔒 macOS Gatekeeper-Info</b></summary>
+
+KeyGenPy ist derzeit nicht mit einem Apple-Developer-Zertifikat signiert.
+Beim ersten Start kann macOS Gatekeeper die Ausführung blockieren.
+
+Vorgehen:
+
+1. App einmal öffnen
+2. Warnung schließen
+3. Systemeinstellungen → Datenschutz & Sicherheit
+4. Ganz nach unten bis zur Warnung „KeyGenPy wurde blockiert…" scrollen
+5. „Dennoch öffnen" auswählen
+6. Falls erneut gewarnt: nochmal „Dennoch öffnen" + Passwort bestätigen
+
+Alternativ (Terminal):
+
+Falls kein „Dennoch öffnen"-Button erscheint, kann das Quarantäne-Attribut
+entfernt werden:
+
+```bash
+# App im Programme-Ordner
+xattr -d com.apple.quarantine "/Applications/KeyGenPy.app"
+
+# App im Downloads-Ordner
+xattr -d com.apple.quarantine "$HOME/Downloads/KeyGenPy.app"
+
+# Allgemein (Pfad anpassen)
+xattr -d com.apple.quarantine /Pfad/zu/KeyGenPy.app
+```
+
+Danach die App erneut starten.
+
+</details>
+
+---
+
 </details>
 
 <details>
@@ -217,6 +288,7 @@ Bei einer neueren Version öffnet sich die Release-Seite im Browser.
 
 </details>
 </details>
+
 ---
 
 <details id="download">
@@ -233,8 +305,6 @@ Bei einer neueren Version öffnet sich die Release-Seite im Browser.
 > ⚠️ **Windows on ARM** wird derzeit nicht unterstützt / not supported / hiện chưa được hỗ trợ.
 
 </details>
-
----
 
 <details>
 <summary><b>7z-Archive entpacken</b></summary>
